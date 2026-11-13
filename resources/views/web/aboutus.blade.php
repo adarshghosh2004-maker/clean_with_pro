@@ -6,8 +6,8 @@
 
 @section('content')
     <!-- ========================
-                                                            SECTION 1: Hero
-                                                            ======================== -->
+                                                                SECTION 1: Hero
+                                                                ======================== -->
     <section class="hero-section">
         @foreach ($pages as $key => $value)
             @if ($value['name'] == 'about')
@@ -22,8 +22,8 @@
     </section>
 
     <!-- ========================
-                                                            SECTION 2: Passion / Our Story
-                                                            ======================== -->
+                                                                SECTION 2: Passion / Our Story
+                                                                ======================== -->
     <section class="section-padding" data-anim="fade-up">
         <div class="container">
             <div class="row align-items-center g-5">
@@ -63,8 +63,8 @@
     </section>
 
     <!-- ========================
-                                                                    SECTION 3: Core Pillars
-                                                                    ======================== -->
+                                                                        SECTION 3: Core Pillars
+                                                                        ======================== -->
     <section class="section-padding" data-anim="fade-up">
         <div class="container">
             <div class="text-center mb-5" data-anim="fade-up">
@@ -122,8 +122,8 @@
     </section>
 
     <!-- ========================
-                                                                    SECTION 4: Professional Edge
-                                                                    ======================== -->
+                                                                        SECTION 4: Professional Edge
+                                                                        ======================== -->
     <section class="section-padding" data-anim="fade-up">
         <div class="container">
             <div class="row align-items-center g-5">
@@ -149,8 +149,8 @@
     </section>
 
     <!-- ========================
-                                                                    SECTION 5: How It Works
-                                                                    ======================== -->
+                                                                        SECTION 5: How It Works
+                                                                        ======================== -->
     <section class="how-it-works-section" data-anim="fade-up">
         <div class="container">
             <div class="text-center mb-3" data-anim="fade-up">
@@ -182,8 +182,8 @@
     </section>
 
     <!-- ========================
-                                                                    SECTION 6: Team – Faces Behind the Shine
-                                                                    ======================== -->
+                                                                        SECTION 6: Team – Faces Behind the Shine
+                                                                        ======================== -->
     <section class="team-section-new" data-anim="fade-up">
         <div class="container">
             <div class="text-center mb-5" data-anim="fade-up">
@@ -194,8 +194,8 @@
                 <!-- Member 1 -->
                 <div class="col-md-4" data-anim="fade-up" data-anim-delay="100">
                     <div class="team-member-card">
-                        <div class="team-initials">RL</div>
-                        <h4 class="fw-bold mb-1">Rose Latchman</h4>
+                        <div class="team-initials">RP</div>
+                        <h4 class="fw-bold mb-1">Rajveer Patel</h4>
                         <p class="text-secondary fw-semibold mb-3">Founder &amp; Director</p>
                         <p class="text-muted small mb-0">"My goal is to bring five-star hotel standards to every home in
                             Melbourne."</p>
@@ -204,8 +204,8 @@
                 <!-- Member 2 -->
                 <div class="col-md-4" data-anim="fade-up" data-anim-delay="200">
                     <div class="team-member-card">
-                        <div class="team-initials">EL</div>
-                        <h4 class="fw-bold mb-1">Edward Latchman</h4>
+                        <div class="team-initials">CP</div>
+                        <h4 class="fw-bold mb-1">Charmy Patel</h4>
                         <p class="text-secondary fw-semibold mb-3">Operations Manager</p>
                         <p class="text-muted small mb-0">"I ensure our cleaners are as dedicated to your home's health
                             as we are."</p>
@@ -226,8 +226,8 @@
     </section>
 
     <!-- ========================
-                                                                    SECTION 8: Testimonials
-                                                                    ======================== -->
+                                                                        SECTION 8: Testimonials
+                                                                        ======================== -->
     <section class="about-testimonials-section" data-anim="fade-up">
         <div class="container">
             <div class="text-center mb-5" data-anim="fade-up">
@@ -260,8 +260,8 @@
     </section>
 
     <!-- ========================
-                                                                    SECTION 9: CTA – Experience the Standard
-                                                                    ======================== -->
+                                                                        SECTION 9: CTA – Experience the Standard
+                                                                        ======================== -->
     <section class="cta-section-new" data-anim="fade-up">
         <div class="container" data-anim="zoom-in">
             <h2 class="display-4 fw-bold mb-4">Experience the Clean With Professionals Standard</h2>
