@@ -812,6 +812,25 @@
             });
         });
     </script>
+    <script>
+        // ── Quote Modal: true modal popup behavior ──
+        (function () {
+            var quoteModal = document.getElementById('EditModel');
+            if (!quoteModal) return;
+            var savedScroll = 0;
+            quoteModal.addEventListener('show.bs.modal', function () {
+                savedScroll = window.scrollY || window.pageYOffset || 0;
+                document.body.classList.add('quote-modal-open');
+                document.body.style.top = '-' + savedScroll + 'px';
+            });
+            quoteModal.addEventListener('hidden.bs.modal', function () {
+                document.body.classList.remove('quote-modal-open');
+                document.body.style.top = '';
+                window.scrollTo(0, savedScroll);
+                savedScroll = 0;
+            });
+        })();
+    </script>
     @yield('pagescript')
 </body>
 
