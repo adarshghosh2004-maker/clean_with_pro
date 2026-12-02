@@ -405,7 +405,7 @@
               </tbody>
                 <tfoot>
               <tr>
-                  <td colspan="2" style="text-align:right;">Grand Total</td>
+                  <td colspan="2" style="text-align:right;">Grand Total (Included 10% GST)</td>
                   <td>${{ number_format($invoice ? $invoice->total : $grandTotal, 2) }}</td>
                 </tr>
             </tfoot>
